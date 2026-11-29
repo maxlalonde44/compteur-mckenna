@@ -1,9 +1,16 @@
 {
- "updated": "2026-11-29T03:08:21.704Z",
+ "updated": "2026-11-29T04:18:22.064Z",
  "mckenna": {
-  "gp": 27,
-  "hits": 0,
-  "firstHit": null,
+  "gp": 28,
+  "hits": 1,
+  "firstHit": {
+   "id": 2026020420,
+   "date": "2026-11-28",
+   "opp": "PIT",
+   "home": false,
+   "hits": 1,
+   "gameNumber": 28
+  },
   "games": [
    {
     "id": 2026020002,
@@ -193,6 +200,13 @@
     "opp": "BOS",
     "home": false,
     "hits": 0
+   },
+   {
+    "id": 2026020420,
+    "date": "2026-11-28",
+    "opp": "PIT",
+    "home": false,
+    "hits": 1
    }
   ]
  },
@@ -871,12 +885,14 @@
    2026020417,
    2026020420,
    2026020422,
-   2026020421
+   2026020421,
+   2026020423,
+   2026020424
   ]
  },
  "poll": {
   "id": "nov27-30",
-  "resolved": false,
+  "resolved": true,
   "games": [
    {
     "choice": "g1127",
